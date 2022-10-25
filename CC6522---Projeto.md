@@ -5,5 +5,7 @@
 * Vinicius Cayres Gago R.A.: 22.120.037-1
 * Bruno Silva Pereira R.A.: 22.217.018-5
 
-
 # Caso de uso
+
+![image](https://user-images.githubusercontent.com/72108170/197893033-5b500c80-9f11-49b7-803d-291b4087a060.png)
+
