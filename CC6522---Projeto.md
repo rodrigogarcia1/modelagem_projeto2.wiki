@@ -6,7 +6,7 @@
 
 # Caso de uso
 
-![image](https://user-images.githubusercontent.com/72108170/197893033-5b500c80-9f11-49b7-803d-291b4087a060.png)
+![Caso de Uso Projeto2](https://user-images.githubusercontent.com/56272453/198157456-178d0b7a-4f98-4292-a049-3fbb722904bd.jpg)
 
 # Descrição
 
