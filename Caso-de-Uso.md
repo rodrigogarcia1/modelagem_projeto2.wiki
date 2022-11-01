@@ -1,5 +1,3 @@
-# Caso de uso
-
 ![Caso de Uso](https://user-images.githubusercontent.com/72108170/199358885-4739dc0b-a775-483f-9bc0-b56e7a28a599.jpg)
 
 # Descrição
